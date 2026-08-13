@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://7kttf4o1oyuv"]
+
+[ext_resource type="Texture2D" uid="uid://l8xw30okdg8i" path="res://scenes/2d/sprites/spritesheet.png" id="1_f8b8f"]
+[ext_resource type="Script" uid="uid://c6umfw84mf58v" path="res://scenes/2d/projectile.gd" id="1_n1f84"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fotnk"]
+radius = 2.0
+height = 8.0
+
+[node name="PlayerProjectile" type="Area2D" unique_id=635705659]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("1_n1f84")
+speed = -95.0
+despawn_limit = -140.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1590585470]
+shape = SubResource("CapsuleShape2D_fotnk")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1483426945]
+texture = ExtResource("1_f8b8f")
+region_enabled = true
+region_rect = Rect2(112, 32, 8, 8)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

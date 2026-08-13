@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://d1uqss8evgtrk"]
+
+[ext_resource type="Script" uid="uid://bdxyiwn030uxt" path="res://scenes/game_2d.gd" id="1_33kf4"]
+[ext_resource type="Texture2D" uid="uid://cw58u3nofkb7x" path="res://scenes/2d/sprites/background.png" id="2_ot337"]
+[ext_resource type="FontFile" uid="uid://etl5jt0t4p1h" path="res://font/m5x7.ttf" id="3_2oatk"]
+[ext_resource type="Script" uid="uid://bwljs4i2h6buk" path="res://scenes/spawn_manager.gd" id="3_icntc"]
+[ext_resource type="Texture2D" uid="uid://l8xw30okdg8i" path="res://scenes/2d/sprites/spritesheet.png" id="5_w2ohb"]
+[ext_resource type="Script" uid="uid://vxytj11h37lj" path="res://scenes/sprite_2d_2.gd" id="6_js4u1"]
+
+[node name="Game2D" type="Node2D" unique_id=92438819]
+script = ExtResource("1_33kf4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=270892072]
+texture = ExtResource("2_ot337")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=482893568]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1303178224]
+
+[node name="LabelScore" type="Label" parent="CanvasLayer" unique_id=1722987628]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -13.0
+offset_right = 30.0
+offset_bottom = 13.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_2oatk")
+theme_override_font_sizes/font_size = 32
+text = "Score:"
+
+[node name="LabelStart" type="Label" parent="CanvasLayer" unique_id=804179406]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -101.0
+offset_top = -11.5
+offset_right = 101.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_2oatk")
+theme_override_font_sizes/font_size = 32
+text = "Press \"Fire\" to start game."
+
+[node name="LabelGameOver" type="Label" parent="CanvasLayer" unique_id=55002086]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_2oatk")
+theme_override_font_sizes/font_size = 32
+text = "Your score:
+High-Score:"
+
+[node name="LabelEnd" type="Label" parent="CanvasLayer" unique_id=291986946]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -102.0
+offset_top = -11.5
+offset_right = 102.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_2oatk")
+theme_override_font_sizes/font_size = 32
+text = "FIRE TO SET HIGH-SCORE!!!"
+
+[node name="SpawnManager" type="Node" parent="." unique_id=135876613]
+script = ExtResource("3_icntc")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=423530942]
+texture = ExtResource("5_w2ohb")
+region_enabled = true
+region_rect = Rect2(48, 0, 78, 33)
+script = ExtResource("6_js4u1")

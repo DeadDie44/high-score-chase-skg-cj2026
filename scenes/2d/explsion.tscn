@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://ce8x7tbxfihvd"]
+
+[ext_resource type="Texture2D" uid="uid://l8xw30okdg8i" path="res://scenes/2d/sprites/spritesheet.png" id="1_f1v5r"]
+[ext_resource type="Script" uid="uid://bp28yrjxo1gxq" path="res://explsion.gd" id="2_3owiq"]
+
+[node name="Explosion" type="Sprite2D" unique_id=430658291]
+texture = ExtResource("1_f1v5r")
+hframes = 8
+vframes = 8
+frame = 24
+script = ExtResource("2_3owiq")

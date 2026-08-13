@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cg28ojvdlayvk"]
+
+[ext_resource type="Script" uid="uid://juwfa7c56b7x" path="res://scenes/3d/player_3d.gd" id="1_vt4iu"]
+[ext_resource type="Script" uid="uid://dhymsamt0fysa" path="res://scenes/3d/camera_3d.gd" id="2_j808m"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_supor"]
+
+[node name="Player3D" type="CharacterBody3D" unique_id=127392743]
+script = ExtResource("1_vt4iu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=248033623]
+shape = SubResource("CapsuleShape3D_supor")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1572141030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54374784, 0)
+script = ExtResource("2_j808m")
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=1095160344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.0973294)
+collision_mask = 16
+hit_from_inside = true
+collide_with_areas = true
+collide_with_bodies = false

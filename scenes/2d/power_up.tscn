@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://r206aruwtjrx"]
+
+[ext_resource type="Texture2D" uid="uid://l8xw30okdg8i" path="res://scenes/2d/sprites/spritesheet.png" id="1_onj6v"]
+[ext_resource type="Script" uid="uid://w4748mdiiupg" path="res://scenes/2d/power_up.gd" id="1_qlddw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qlddw"]
+
+[node name="power_up" type="Area2D" unique_id=130521601]
+collision_layer = 4
+script = ExtResource("1_qlddw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1116775890]
+shape = SubResource("CircleShape2D_qlddw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=861504342]
+texture = ExtResource("1_onj6v")
+hframes = 8
+vframes = 8
+frame = 16
+region_rect = Rect2(0, 40, 16, 16)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

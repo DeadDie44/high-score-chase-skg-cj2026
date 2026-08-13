@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://b6voukvq6l33"]
+
+[ext_resource type="Script" uid="uid://dqugusdw2mk6" path="res://scenes/game_menu.gd" id="1_qdaa4"]
+[ext_resource type="FontFile" uid="uid://etl5jt0t4p1h" path="res://font/m5x7.ttf" id="1_vrsc2"]
+
+[sub_resource type="Theme" id="Theme_ysvk1"]
+default_font = ExtResource("1_vrsc2")
+default_font_size = 32
+
+[node name="GameMenu" type="Control" unique_id=148024221]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_ysvk1")
+script = ExtResource("1_qdaa4")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1816880275]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.27022192, 0.27022192, 0.2702219, 1)
+
+[node name="ButtonClose" type="Button" parent="." unique_id=1547690748]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Close Menu
+"
+
+[node name="ButtonSettings" type="Button" parent="." unique_id=1493329227]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Settings"
+
+[node name="ButtonQuit" type="Button" parent="." unique_id=864658704]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Quit To Title Screen"
+
+[node name="Hint" type="Label" parent="." unique_id=1004197091]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -138.0
+offset_right = 138.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "Hint: Press \"E\" to interact. \"WASD\" to move. \"Space\" to attack"
+
+[connection signal="pressed" from="ButtonClose" to="." method="_on_button_close_pressed"]
+[connection signal="pressed" from="ButtonSettings" to="." method="_on_button_settings_pressed"]
+[connection signal="pressed" from="ButtonQuit" to="." method="_on_button_quit_pressed"]

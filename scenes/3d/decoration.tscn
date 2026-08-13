@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bbke3rmh2aqx4"]
+
+[ext_resource type="PackedScene" uid="uid://bqmldsn7slg3w" path="res://scenes/3d/meshes/arcade_cabinet.glb" id="1_og06h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ww2fw"]
+size = Vector3(1, 2, 1.0688477)
+
+[node name="Decoration" type="StaticBody3D" unique_id=641434357]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=331162352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.034423828)
+shape = SubResource("BoxShape3D_ww2fw")
+
+[node name="arcade_cabinet" parent="." unique_id=111796205 instance=ExtResource("1_og06h")]

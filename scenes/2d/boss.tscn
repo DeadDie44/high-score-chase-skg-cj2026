@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b225ktsei6ae1"]
+
+[ext_resource type="Script" uid="uid://ba6l1pjdovost" path="res://scenes/2d/boss.gd" id="1_26a3h"]
+[ext_resource type="Texture2D" uid="uid://l8xw30okdg8i" path="res://scenes/2d/sprites/spritesheet.png" id="1_v3r4n"]
+[ext_resource type="Script" uid="uid://bbmaawr3oy0mp" path="res://scenes/2d/animate_sprite.gd" id="3_fs1rq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_26a3h"]
+
+[node name="boss" type="Area2D" unique_id=424908994]
+collision_layer = 2
+collision_mask = 16
+script = ExtResource("1_26a3h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1227487347]
+shape = SubResource("CircleShape2D_26a3h")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1833818949]
+texture = ExtResource("1_v3r4n")
+hframes = 4
+vframes = 4
+frame = 8
+region_rect = Rect2(0, 64, 32, 32)
+script = ExtResource("3_fs1rq")
+final_frame = 3
+frame_y = 2
